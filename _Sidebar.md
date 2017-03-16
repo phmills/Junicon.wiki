@@ -3,7 +3,7 @@
 - [Download](../releases)
 - [Installing](Installation)
 - [Running](Usage)
-- [Samples](Usage)
+- [Samples](Sample Programs)
   - [Hello World](Sample Hello World)
   - [Language Features](Sample Scripts)
   - [Java Integration](Sample Java Integration)
