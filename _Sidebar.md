@@ -2,7 +2,7 @@
 - [Overview](Overview)
 - [Download](../releases)
 - [Installing](Installation)
-- [Running](Usage)
+- [Running](Sample Scripts)
 - [Samples](Sample Programs)
   - [Hello World](Sample Hello World)
   - [Language Features](Sample Scripts)
